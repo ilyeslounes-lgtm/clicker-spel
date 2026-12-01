@@ -8,7 +8,7 @@ body {
     text-align: left;
   }
   
-  /* Den svarta terminalen högst upp hjälp av AI för vilken färg och font de använder */
+  /* Den svarta terminalen högst upp hjälp av AI för vilken färg och font de använder och med REM för att den ska finnas där */
   #console {
     background-color: black;
     color: white;
