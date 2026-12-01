@@ -11,7 +11,7 @@
 
   <div id="console">
     <p class="old-msg">. Welcome to Stone Clicker</p>
-    <p id="message-area">&gt; Ready to mine stones|</p>
+    <p id="message-area">> Ready to mine stones|</p>
   </div>
    <!--Fick hjälp med med konsolen av AI så jag kan få den där konsolen visas-->
   <div id="game">
@@ -21,8 +21,16 @@
 
     <div id="stats">
       <h2>Mining Stats</h2>
-      <hr>
       <p>Stones per click: <span id="points-per-click">1</span></p>
+      <p>Current Depth: <span id="depth">0</span>m (<span id="rock-layer">Topsoil & Gravel</span>)</p>
+      <p>Pickaxe Condition: <span id="durability">100</span>%</p>
+    </div>
+        <!--Ai gav mig ideer hur jag kunde göra den mer stone digging baserad och den gav mig ideer med vad jag borde ha för slags uppdateringar fast exakt som den grejen med universal paperclips-->
+    <div id="quarry-upgrades">
+      <h2>Quarry Equipment</h2>
+      <button id="upgrade-pickaxe">Sharpen Pickaxe (Cost: <span id="pickaxe-cost">15</span> Stones)</button>
+      <button id="buy-miner">Hire Quarry Worker (Cost: <span id="miner-cost">50</span> Stones)</button>
+      <p>Quarry Workers: <span id="miners">0</span> (Mining <span id="sps">0</span> stones/sec)</p>
     </div>
   </div>
 
