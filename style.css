@@ -1,4 +1,5 @@
 
+
 body {
     font-family: "Times New Roman", Times, serif;
     background-color: white;
@@ -7,35 +8,51 @@ body {
     padding: 0;
     text-align: left;
   }
-  
-  /* Den svarta terminalen högst upp hjälp av AI för vilken färg och font de använder och med REM för att den ska finnas där */
+  /* style för basen texten ska vara åt vänster typsnitt ska vara times new roman times serif bakgrund ska vara vit färg på text svart och space 0 och space utanför objektet 0 */
+
+  /* Den svarta terminalen högst upp hjälp av AI för vilken färg och font de använder och med REM för att den ska finnas där  och font size space där i bottom 15 px*/
   #console {
     background-color: black;
     color: white;
     font-family: "Courier New", Courier, monospace;
     font-size: 0.9rem;
-    padding: 10px 15px;
+    padding: 15px;
     margin-bottom: 15px;
   }
   
   #console p {
-    margin: 3px 0;
+    margin: 3px ;
   }
+  /*Console p ska ha margin 3px */
   
   .old-msg {
     color: grey;
   }
+  /*De gamla meddelanden I konsol loggen ska bli grå*/ 
+  #game {
+    padding: 25px;
+    max-width: 800px;
+  }
+  /* spel området ska ha padding med 25 och max withd ska vra 800 */
   
-  
- 
+  /*knappen ska ha en pointer för en cursor och padding 10 px och font familj margin right ska ha 6 px och margin bottom 6 px*/
+  button {
+    cursor: pointer;
+    padding: 10px;
+    font-family: "Times New Roman", Times, serif;
+    margin-right: 6px;
+    margin-bottom: 6px;
+  }
+ /*pointer för cursor och padding ska vara 12 px och font familjen ska vara times new roman */
   #buy-upgrade {
     cursor: pointer;
-    padding: 4px 12px;
+    padding: 12px;
     font-family: "Times New Roman", Times, serif;
   }
-
+ /* knappen är disabled cursor ÄR INTE TILLÅTET!! och ingen färg på knappen wow*/
   .disabled,
   button:disabled {
     opacity: 0.5;
     cursor: not-allowed;
+  }
   }
