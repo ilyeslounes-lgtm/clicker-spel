@@ -8,7 +8,7 @@
   <script src="script.js" defer></script>
 </head>
 <body>
-
+ <!-- Anpassning till device och titel samtidigt länkar till java och css-->
   <div id="console">
     <p class="old-msg">. Welcome to Stone Clicker</p>
     <p id="message-area">> Ready to mine stones|</p>
@@ -16,15 +16,17 @@
    <!--Fick hjälp med med konsolen av AI så jag kan få den där konsolen visas-->
   <div id="game">
     <h1>Stones: <span id="score">0</span></h1>
+    <!--rubrik-->
 
     <button id="click-target">Make Stone</button>
-
+     <!--knapp för att skapa sten-->
     <div id="stats">
       <h2>Mining Stats</h2>
       <p>Stones per click: <span id="points-per-click">1</span></p>
       <p>Current Depth: <span id="depth">0</span>m (<span id="rock-layer">Topsoil & Gravel</span>)</p>
       <p>Pickaxe Condition: <span id="durability">100</span>%</p>
     </div>
+    <!--En div med stats där jag snackar om sten per klick och djup och pickaxe kondition-->
         <!--Ai gav mig ideer hur jag kunde göra den mer stone digging baserad och den gav mig ideer med vad jag borde ha för slags uppdateringar fast exakt som den grejen med universal paperclips-->
     <div id="quarry-upgrades">
       <h2>Quarry Equipment</h2>
@@ -32,13 +34,13 @@
       <div id="upgrade-card">
         <h3>Better Pickaxe</h3>
         <p>+1 stone per click</p>
-        <p>Cost: <span id="upgrade-cost">10</span> Stones</p>
+        <p>Cost: <span id="upgrade-cost">30</span> Stones</p>
         <button id="buy-upgrade">Buy</button>
       </div>
-
+       <!--redskap för quarry  och sen div där uppe finns uppgraderingar för pickaxe och öka sten per klick samtdiigt kostnaden där nere där finns mina uppgraderingar för mina workers -->
       <button id="upgrade-pickaxe">Sharpen Pickaxe (Cost: <span id="pickaxe-cost">15</span> Stones)</button>
       <button id="buy-miner">Hire Quarry Worker (Cost: <span id="miner-cost">50</span> Stones)</button>
-      <p>Quarry Workers: <span id="miners">0</span> (Mining <span id="sps">0</span> stones/sec)</p>
+      <p>Quarry Workers: <span id="miners">0</span> (Mining <span id="stones-per-second">0</span> stones/sec)</p>
     </div>
   </div>
 
